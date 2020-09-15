@@ -54,9 +54,9 @@ $ git branch --force release main
 Build `main` and push:
 
 ```script
+$ ./mvnw clean install
 $ git add .
 $ git commit -m "build: Start V2 stream"
-$ ./mvnw clean install
 $ git push origin main
 ```
 
