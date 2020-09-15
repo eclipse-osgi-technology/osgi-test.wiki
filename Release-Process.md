@@ -72,6 +72,11 @@ $ git push --force origin release V1.RC1
 
 * Verify that that the Wiki release notes are updated.
 
+```script
+$ git shortlog V1.DEV..release --no-merges
+```
+where `V1.DEV` is the commit which started the V1 stream. 
+
 ## RC2...
 
 * When there are changes on `main` that should be incorporated on the next release candidate they should be cherry picked onto `release`. 
