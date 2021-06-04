@@ -1,3 +1,12 @@
 Release Notes 1.0.0
 
-* TBD
+Updates since 0.10.0:
+
+* Initial release from the OSGi Technology Project at Eclipse.
+* `MapStream` updated with additional `flatMapKey` and `flatMapValue` methods.
+* `ServiceAware` now has a close method to allow test code to release service dependencies as part of the test.
+* BOM artifact added.
+* `AnyService` class added to inject services without respect to the service type.
+* `InjectInstallBundle` renamed to `InjectBundleInstaller` and `InstallBundle` renamed to `BundleInstaller`.
+* Added `InjectInstalledBundle` annotation to install and optionally start a specified bundle.
+* Added `ServiceReferenceAssert`.
