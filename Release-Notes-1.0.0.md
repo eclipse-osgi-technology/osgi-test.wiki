@@ -10,3 +10,6 @@ Updates since 0.10.0:
 * `InjectInstallBundle` renamed to `InjectBundleInstaller` and `InstallBundle` renamed to `BundleInstaller`.
 * Added `InjectInstalledBundle` annotation to install and optionally start a specified bundle.
 * Added `ServiceReferenceAssert`.
+
+Dependency updates:
+* The assertj projects now require `assertj-core` 3.19.0.
