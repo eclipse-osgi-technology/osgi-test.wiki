@@ -10,6 +10,7 @@ Updates since 0.10.0:
 * `InjectInstallBundle` renamed to `InjectBundleInstaller` and `InstallBundle` renamed to `BundleInstaller`.
 * Added `InjectInstalledBundle` annotation to install and optionally start a specified bundle.
 * Added `ServiceReferenceAssert`.
+   * Added `Dictionaries.asDictionary(ServiceReference)`, to provide a dictionary view over service reference properties.
 * Configuration annotations now support bundle location.
 
 Dependency updates:
