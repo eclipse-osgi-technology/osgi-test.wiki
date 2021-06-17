@@ -12,6 +12,7 @@ Updates since 0.10.0:
 * Added `ServiceReferenceAssert`.
    * Added `Dictionaries.asDictionary(ServiceReference)`, to provide a dictionary view over service reference properties.
 * Configuration annotations now support bundle location.
+* AssertJ support updated to work with [API changes](https://assertj.github.io/doc/#assertj-core-3-20-0-release-notes) in `assertj-core` 3.20.0 while still working on `assertj-core` 3.19.0. 
 
 Dependency updates:
 * The assertj projects now require `assertj-core` 3.19.0.
