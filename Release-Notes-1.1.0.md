@@ -1,6 +1,6 @@
 Release Notes 1.1.0
 
-Updates since 1.0.0:
+Updates since [1.0.0](https://github.com/osgi/osgi-test/wiki/Release-Notes-1.0.0):
 
 * Added `ServiceRegistrationAssert`. 
 
