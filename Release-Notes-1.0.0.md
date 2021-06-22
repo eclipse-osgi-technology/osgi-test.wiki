@@ -1,6 +1,6 @@
 Release Notes 1.0.0
 
-Updates since 0.10.0:
+Updates since [0.10.0](https://github.com/osgi/osgi-test/wiki/Release-Notes-0.10.0):
 
 * Initial release from the OSGi Technology Project at Eclipse.
 * `MapStream` updated with additional `flatMapKey` and `flatMapValue` methods.
