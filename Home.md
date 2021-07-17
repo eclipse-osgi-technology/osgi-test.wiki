@@ -16,4 +16,4 @@ This wiki is for general osgi-test project information.
 
 There are example projects in the [examples](https://github.com/osgi/osgi-test/tree/main/examples) subdirectory of this repository.
 
-At the time of writing, there was a single Maven-based example project that was originally used as part of our inaugural [osgi-test presentation at EclipseCon 2020](https://www.eclipsecon.org/2020/sessions/easier-integration-testing-osgi-open-source-osgi-test-project).
+At the time of writing, there is a Maven-based example project that was originally used as part of our inaugural [osgi-test presentation at EclipseCon 2020](https://www.eclipsecon.org/2020/sessions/easier-integration-testing-osgi-open-source-osgi-test-project) and an equivalent Gradle-based example (non-Bnd workspace).
