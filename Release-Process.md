@@ -97,7 +97,6 @@ git checkout release
 ```
 
 * Remove `-SNAPSHOT` from `<revision>V1-SNAPSHOT</revision>` in `pom.xml`.
-* Replace `HEAD` from `<tag>HEAD</tag>` with `V1` in `pom.xml`.
 
 ```script
 git add .
