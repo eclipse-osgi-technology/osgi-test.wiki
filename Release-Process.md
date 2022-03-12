@@ -108,6 +108,8 @@ git push origin release V1
 
 After the push, the release will be built and released into the `staging` repository. 
 
+* The releaser must then review the `staging` to ensure the release is as expected. If ok, then the releaser must release the staging repository to complete the release process.
+
 * Go to `https://github.com/osgi/osgi-test/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to:
 
 `OSGi Testing Support V1`
@@ -116,4 +118,3 @@ and set the description to include a link the the release wiki page
 
 `See [Release Notes](https://github.com/osgi/osgi-test/wiki/Release-Notes-V1).`
 
-* The releaser must then review the `staging` to ensure the release is as expected. If ok, then the releaser must close and release the staging repository to complete the release process.
