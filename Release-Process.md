@@ -111,9 +111,9 @@ After the push, the release will be built and released into the `staging` reposi
 
 * Go to `https://github.com/osgi/osgi-test/releases/tag/V1` and create a GitHub Release for the `V1` tag. Set the release title to:
 
-`OSGi Testing Support V1`
+    `OSGi Testing Support V1`
 
-and set the description to include a link the the release wiki page 
+    and set the description to include a link the the release wiki page 
 
-`See [Release Notes](https://github.com/osgi/osgi-test/wiki/Release-Notes-V1).`
+    `See [Release Notes](https://github.com/osgi/osgi-test/wiki/Release-Notes-V1).`
 
