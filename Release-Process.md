@@ -117,3 +117,4 @@ After the push, the release will be built and released into the `staging` reposi
 
     `See [Release Notes](https://github.com/osgi/osgi-test/wiki/Release-Notes-V1).`
 
+* Create a new release record for the [OSGi Technology Project](https://projects.eclipse.org/projects/technology.osgi-technology) at Eclipse.
