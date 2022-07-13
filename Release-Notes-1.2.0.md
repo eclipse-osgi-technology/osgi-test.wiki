@@ -1,5 +1,3 @@
-Release Notes 1.2.0
-
 Updates since [1.1.0](https://github.com/osgi/osgi-test/wiki/Release-Notes-1.1.0):
 
 * Fixes to how the `BundleContext` for a `Class` is computed. There is now a `ContextHelper` class which provide a common implementation and exceptions when no `BundleContext` is available.
