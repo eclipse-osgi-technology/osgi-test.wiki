@@ -20,3 +20,9 @@ This wiki is for general osgi-test project information.
 There are example projects in the [examples](https://github.com/osgi/osgi-test/tree/main/examples) subdirectory of this repository.
 
 There is a Maven-based example project that was originally used as part of our inaugural [osgi-test presentation at EclipseCon 2020](https://www.eclipsecon.org/2020/sessions/easier-integration-testing-osgi-open-source-osgi-test-project), an equivalent Gradle-based example project (non-Bnd workspace), and an equivalent Bnd Workspace Gradle-based example project.
+
+## Useful information
+
+This wiki holds useful information about various test components.
+
+* [Test Configuration Lifecycle ](Configuration-Lifecycle)
