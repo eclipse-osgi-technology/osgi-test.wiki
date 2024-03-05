@@ -1,7 +1,20 @@
 Updates since [1.2.1](https://github.com/osgi/osgi-test/wiki/Release-Notes-1.2.1):
 
-* TBD
+* Refactoring and cleanup of ArgumentsProvider implementations
+* Add cardinality member to ServiceSource
+* Significant refactoring and bug fixing for junit5.cm
+  - Better lifecycle enforcement of configuration scopes, including resetting to previous configurations
+  - Speed improvements due improvements in the BlockingConfigurationHandler
+  - Reduction in "configuration churn" by using updateIfDifferent
+  - Avoid updating injected configurations when no `@Property` entries are defined
+  - Configurations provided outside of junit5.cm are no longer edited
+  - Factory configurations can now use the default naming scheme
+  - Configuration Locations default to unset when not set.
+* New features in junit5.cm
+  - Configuration properties can now be sourced from a variety of locations including System Properties and JUnit context
+  - Configuration properties can now use Java `Formatter` style templates when constructing values
+  - `@WithConfiguration` and `@WithFactoryConfiguration` can now be used as meta-annotations to create more readable tests
 
 Dependency updates:
-* TBD
+* bnd 6.3.1 -> 6.4.0
 
