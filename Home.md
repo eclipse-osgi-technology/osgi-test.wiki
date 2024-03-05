@@ -4,6 +4,7 @@ This wiki is for general osgi-test project information.
 
 ## Release notes
 
+* [1.4.0](Release-Notes-1.4.0)
 * [1.3.0](Release-Notes-1.3.0)
 * [1.2.1](Release-Notes-1.2.1)
 * [1.2.0](Release-Notes-1.2.0)
