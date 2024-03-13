@@ -18,7 +18,7 @@ Updates since [1.2.1](https://github.com/osgi/osgi-test/wiki/Release-Notes-1.2.1
 Dependency updates:
 * bnd 6.3.1 -> 6.4.0
 * AssertJ 3.23.1
-* JUnit Jupiter 5.8.2 (1.8.2 runtime)
+* JUnit Jupiter 5.6 -> 5.8.2 (1.8.2 runtime)
 
 The AssertJ and JUnit Jupiter version updates are necessary to set a consistent base level for JUnit across the project. As AssertJ's JUnit dependency is optional (but not really optional) the class graph can easily be broken if osgi-test permits older versions of JUnit Jupiter.
 
